@@ -1,4 +1,4 @@
-# [EN] VoidIndex Assets
+# VoidIndex Assets (EN)
 
 This repository contains original artwork and media assets by VoidIndex (율무차한스푼).
 Usage terms are described in the LICENSE file.
@@ -19,7 +19,7 @@ Use the `raw.githubusercontent.com` URL to embed images in Markdown.
 
 ---
 
-# [KR] VoidIndex Assets (보관소)
+# [KR] VoidIndex Assets (KO)
 
 이 저장소는 VoidIndex(율무차한스푼)의 원본 아트워크 및 미디어 에셋을 보관합니다.  
 사용 조건 및 허용 범위는 `LICENSE` 파일에 따릅니다.
